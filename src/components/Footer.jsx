@@ -15,7 +15,7 @@ export default function Footer() {
         <div className="foot-grid">
           <div>
             <Link className="logo" to="/">
-              <span className="logo-mark">{BRAND.initial}</span>
+              <img className="logo-mark" src={BRAND.logoMark} alt="" />
               {BRAND.name}
             </Link>
             <p className="foot-blurb">{BRAND.tagline}</p>
@@ -34,7 +34,7 @@ export default function Footer() {
             <h4>Company</h4>
             <ul>
               <li><Link to="/why-us">Why us</Link></li>
-              <li><Link to="/custom-software">Custom development</Link></li>
+              <li><Link to="/custom-software">Services</Link></li>
               <li><Link to="/updates">Updates</Link></li>
               <li><Link to="/contact">Contact</Link></li>
             </ul>

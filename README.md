@@ -1,7 +1,8 @@
-# NDIS Software Company Website (React + Vite + React Router)
+# WellZED Website (React + Vite + React Router)
 
-Multi-page marketing site for an Australian NDIS software company.
-Placeholder brand: **Lumora Tech** — replace via `src/data/site.js`.
+Multi-page marketing site for WellZED, an Australian NDIS software company.
+Brand details, copy and product info live in `src/data/site.js`.
+Logo assets (`logo-mark.png`, `logo-lockup.png`) live in `public/`.
 
 ## Quick start
 

@@ -104,7 +104,7 @@ export default function ContactPage() {
                   <a href={BRAND.phoneHref}>{BRAND.phone}</a>
                 </li>
                 <li>
-                  <span className="contact-label">Office</span>
+                  <span className="contact-label">Postal address</span>
                   <span>{BRAND.address}</span>
                 </li>
                 <li>

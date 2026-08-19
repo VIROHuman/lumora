@@ -5,22 +5,24 @@
 ------------------------------------------------------------------ */
 
 export const BRAND = {
-  name: 'Lumora Tech',            // ← replace with the real company name
-  legalName: 'Lumora Tech Pty Ltd',
-  initial: 'L',                   // letter shown in the logo mark
-  email: 'hello@lumoratech.com.au',
-  phone: '+61 (0)0 0000 0000',
-  phoneHref: 'tel:+61000000000',
-  abn: 'ABN 00 000 000 000',
-  address: 'Level 0, 000 Example St, Melbourne VIC 3000', // ← replace
+  name: 'WellZED',
+  legalName: 'WellZED Pty Ltd',
+  logoMark: '/logo-mark.png',     // circular Z icon, transparent background
+  logoLockup: '/logo-lockup.png', // icon + wordmark + tagline, transparent background
+  email: 'hello@wellzed.com.au',
+  phone: '+61 (0)0 0000 0000',    // ← replace with the real number
+  phoneHref: 'tel:+61000000000',  // ← replace with the real number
+  abn: 'ABN 00 000 000 000',      // ← replace with the real ABN
+  address: 'PO Box 4357, Harrisdale WA 6112',
+  strapline: 'Intelligent. Integrated. Impactful.',
   tagline:
-    'Australian software studio specialising in NDIS technology for plan managers, providers and participants.',
+    'A Western Australian software and IT services company building NDIS technology, cloud, AI and enterprise solutions for organisations across the sector and beyond.',
 }
 
 export const NAV_LINKS = [
   { to: '/products', label: 'Products' },
   { to: '/why-us', label: 'Why us' },
-  { to: '/custom-software', label: 'Custom software' },
+  { to: '/custom-software', label: 'Services' },
   { to: '/updates', label: 'Updates' },
   { to: '/contact', label: 'Contact' },
 ]
@@ -187,37 +189,47 @@ export const VALUES = [
 ]
 
 export const DEV_SERVICES = [
-  ['Plan manager & provider portals', 'Participant statements, claims tracking and provider self-service in one place.'],
-  ['Integrations & automation', 'Connect Xero, PRODA/PACE workflows, email inboxes and your existing CRM.'],
-  ['Web & mobile apps', 'From internal tools to participant-facing apps, designed for accessibility first.'],
-  ['Data & reporting', 'Dashboards that turn claims data into utilisation, margin and compliance insight.'],
+  ['DevOps & platform engineering', 'CI/CD pipelines, automated testing and continuous delivery that let your team ship safely and often, without babysitting a release.'],
+  ['Web & mobile app development', 'Scalable web platforms and cross-platform React Native apps, built on one codebase for iOS and Android.'],
+  ['Cloud migration', 'Servers, databases, applications and email migrated to cloud, dedicated or virtual environments with minimal disruption.'],
+  ['AI solution development', 'AI and machine learning applications that automate manual work and turn messy data into structured, usable output.'],
+  ['Enterprise application development', 'Enterprise-grade platforms for finance, supply chain, HR and banking, built to scale as the business does.'],
+  ['Tax technology services', 'Digital tax transformation and automated compliance reporting, built for real-time reporting requirements.'],
 ]
 
 /* Custom Software page — expanded service detail */
 export const DEV_SERVICES_DETAIL = [
   {
-    title: 'Plan manager & provider portals',
-    desc: 'Self-service portals that cut inbound calls and emails: participant statements, live budget views, claims status, provider onboarding and document exchange — all behind proper role-based access.',
+    title: 'DevOps & platform engineering',
+    desc: 'We build CI/CD pipelines that turn deployment from an event into a routine — automated testing, continuous integration, continuous security scanning and continuous delivery, tuned to how your team actually works. Less manual gatekeeping, fewer late-night releases, more confidence in every push.',
   },
   {
-    title: 'Integrations & automation',
-    desc: 'We connect the systems you already run. Xero and accounting sync, PRODA/PACE claiming workflows, email inbox ingestion, CRM and rostering integrations — with retries, logging and alerting so nothing silently fails.',
+    title: 'Web application development',
+    desc: 'From line-of-business portals to public-facing platforms, we build web applications on modern, well-supported frameworks — architected to stay reliable and fast as your user base and feature set grow, not just at launch.',
   },
   {
-    title: 'Web & mobile apps',
-    desc: 'Internal tools for your team or participant-facing apps for the public — designed accessibility-first, built in React and Flutter, and shipped through app stores or the browser.',
+    title: 'Mobile application development',
+    desc: 'We build cross-platform mobile apps with React Native, so you ship one codebase to iOS and Android without doubling your development cost or your ongoing maintenance burden — backed by one of the most active open-source communities in mobile.',
   },
   {
-    title: 'Data & reporting',
-    desc: 'Turn claims data into answers: utilisation by category, margin by service line, exception rates, payment times. Dashboards your auditors and your board can both read.',
+    title: 'Cloud migration',
+    desc: "Servers, databases, applications and email — we plan and execute migrations to cloud, dedicated and virtual environments with minimal disruption to the business running on them. If you know you need to move but aren't sure where to start, that first conversation is ours to have.",
   },
   {
-    title: 'AI document processing',
-    desc: 'The same OCR and extraction engine behind our Invoice Processor, applied to your documents — service agreements, quotes, referrals — with humans kept in the loop for anything uncertain.',
+    title: 'Plugin development',
+    desc: 'Custom plugins built around the tools your business already runs on. We work extensively across the Atlassian ecosystem — Jira, Confluence, Bitbucket, Jenkins and SonarQube — plus governance and compliance tooling, so if there\u2019s a workflow gap a plugin could close, we can likely build it.',
   },
   {
-    title: 'Legacy system rescue',
-    desc: 'Inherited a spreadsheet empire or an unsupported system? We map it, stabilise it, and migrate it in stages — without stopping your operations mid-flight.',
+    title: 'AI solution development',
+    desc: 'We design and build AI and machine learning-backed applications that take over the manual, repetitive work sitting between your team and their actual jobs — document extraction, data classification, decision support — turning scattered inputs into structured, usable output. It\u2019s the same class of engine behind our own Invoice Processor, applied to your business.',
+  },
+  {
+    title: 'Tax technology services',
+    desc: 'Our tax technology practice designs digital tax structures and modernises existing ones — automating compliance reporting, reducing manual reconciliation and preparing you for real-time and digital tax reporting obligations as they roll out across jurisdictions. We support both day-to-day reporting and longer-term strategic transformation.',
+  },
+  {
+    title: 'Enterprise application development',
+    desc: "We build and modernise enterprise applications that automate complex business processes — finance and accounting, supply chain, HR, banking and beyond — designed to hold up under real operational load and scale as the business does. Inherited a legacy system that's overdue for a rebuild? We'll map it, stabilise it and migrate it in stages without stopping the business mid-flight.",
   },
 ]
 
@@ -240,9 +252,9 @@ export const ENGAGEMENT_MODELS = [
 ]
 
 export const TECH_STACK = [
-  'React', 'TypeScript', '.NET', 'Node.js', 'Python', 'PostgreSQL',
-  'Azure (AU regions)', 'AWS (Sydney)', 'Flutter', 'Xero API',
-  'OCR / AI extraction', 'WCAG 2.2 AA',
+  'React', 'React Native', 'TypeScript', '.NET', 'Node.js', 'Python', 'PostgreSQL',
+  'Azure (AU regions)', 'AWS (Sydney)', 'Atlassian suite', 'Jenkins / CI-CD',
+  'AI / ML', 'Xero API', 'WCAG 2.2 AA',
 ]
 
 export const STEPS = [

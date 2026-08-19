@@ -9,7 +9,7 @@ export default function Header() {
     <header className="header">
       <div className="wrap nav">
         <Link className="logo" to="/">
-          <span className="logo-mark">{BRAND.initial}</span>
+          <img className="logo-mark" src={BRAND.logoMark} alt="" />
           {BRAND.name}
         </Link>
         <nav className={`nav-links ${menuOpen ? 'open' : ''}`} aria-label="Main navigation">

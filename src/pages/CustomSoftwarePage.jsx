@@ -9,9 +9,9 @@ export default function CustomSoftwarePage() {
   return (
     <main>
       <PageHero
-        eyebrow="Custom software development"
+        eyebrow="IT services & custom development"
         title="Your workflow isn't off-the-shelf. Your software shouldn't be either."
-        lede="We design and build custom platforms for NDIS businesses and beyond — delivered by a local team that already understands the sector's rules, pricing and compliance obligations."
+        lede="We're a Western Australian IT services company. Beyond our NDIS product suite, we design and build DevOps pipelines, web and mobile applications, cloud migrations, plugins, AI solutions, tax technology and enterprise platforms — delivered by a local team."
       >
         <div className="hero-ctas">
           <Link className="btn btn-primary" to="/contact">Start a conversation</Link>
@@ -23,7 +23,7 @@ export default function CustomSoftwarePage() {
         <div className="wrap">
           <div className="sec-head" data-reveal>
             <p className="kicker">What we build</p>
-            <h2>From portals to pipelines</h2>
+            <h2>Full-spectrum IT services</h2>
           </div>
           <div className="services-grid">
             {DEV_SERVICES_DETAIL.map((s) => (

@@ -3,18 +3,18 @@
    To re-theme the site, change these first.
    ================================================================== */
 :root {
-  --ink: #171238;        /* deep indigo — dark surfaces, headings */
-  --ink-2: #221B4E;
-  --violet: #6C4CF1;     /* primary brand */
-  --violet-deep: #4B2FD6;
-  --orchid: #B7A6FA;     /* light violet — console codes */
-  --aqua: #2DD4BF;       /* success / live accents */
-  --aqua-deep: #0FA893;
-  --amber: #FF9D5C;      /* warm accent (stats, news tags) */
-  --mist: #F8F7FD;       /* page background */
+  --ink: #142A47;        /* WellZED navy — dark surfaces, headings */
+  --ink-2: #0B1B31;       /* deeper navy — app-tile / footer-dark surfaces */
+  --violet: #142A47;     /* primary brand (mapped to navy for compatibility) */
+  --violet-deep: #0B1B31;
+  --orchid: #7A8CA8;     /* muted steel — secondary mono/code accents */
+  --aqua: #A69643;       /* WellZED gold — success / live accents */
+  --aqua-deep: #8C7A34;
+  --amber: #C9A227;      /* warm gold accent (stats, news tags) */
+  --mist: #F7F8FA;       /* page background */
   --card: #FFFFFF;
-  --line: #E6E2F6;       /* borders */
-  --slate: #565073;      /* secondary text */
+  --line: #E3E7ED;       /* borders */
+  --slate: #4C5A6E;       /* secondary text */
   --radius: 18px;
   --display: "Bricolage Grotesque", sans-serif;
   --body: "Inter", sans-serif;
@@ -60,9 +60,8 @@ section { padding: 96px 0; }
   font-family: var(--display); font-weight: 800; font-size: 1.3rem; letter-spacing: -.02em;
 }
 .logo-mark {
-  width: 32px; height: 32px; border-radius: 9px;
-  background: linear-gradient(135deg, var(--violet), var(--aqua) 120%);
-  display: grid; place-items: center; color: #fff; font-size: .95rem; font-weight: 800;
+  width: 34px; height: 34px;
+  display: block; object-fit: contain; flex-shrink: 0;
 }
 .nav-links { display: flex; gap: 30px; }
 .nav-links a { text-decoration: none; font-size: .92rem; font-weight: 500; color: var(--slate); transition: color .15s; }
